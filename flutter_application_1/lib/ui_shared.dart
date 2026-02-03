@@ -1,6 +1,4 @@
 import 'package:flutter/material.dart';
-
-// ✅ Button gradient
 const LinearGradient purpleGradient = LinearGradient(
   begin: Alignment.topCenter,
   end: Alignment.bottomCenter,
@@ -9,9 +7,6 @@ const LinearGradient purpleGradient = LinearGradient(
     Color(0xFFB7B0E6),
   ],
 );
-
-
-// ✅ Progress fill gradient with fade
 const LinearGradient progressFadeGradient = LinearGradient(
   begin: Alignment.centerLeft,
   end: Alignment.centerRight,
@@ -26,8 +21,6 @@ const LinearGradient progressFadeGradient = LinearGradient(
     1.0,
   ],
 );
-
-// ✅ Page transition
 Route fadeSlideRoute(Widget page) {
   return PageRouteBuilder(
     transitionDuration: const Duration(milliseconds: 250),

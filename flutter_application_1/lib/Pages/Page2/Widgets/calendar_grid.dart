@@ -19,7 +19,7 @@ class CalendarGrid extends StatelessWidget {
   }
 
   int _firstWeekdayOfMonth(int y, int m) {
-    return DateTime(y, m, 1).weekday; // Monday=1 ... Sunday=7
+    return DateTime(y, m, 1).weekday;
   }
 
   @override
@@ -57,8 +57,6 @@ class CalendarGrid extends StatelessWidget {
         ),
       ),
     );
-
-    // Previous month faded
     for (int i = 1; i < firstWk; i++) {
       final int dayNum = daysInPrevMonth - (firstWk - 1) + i;
       tiles.add(
@@ -72,8 +70,6 @@ class CalendarGrid extends StatelessWidget {
         ),
       );
     }
-
-    // Current month
     for (int d = 1; d <= daysInThisMonth; d++) {
       final DateTime date = DateTime(year, month, d);
       final bool isFuture = date.isAfter(today);
@@ -102,8 +98,6 @@ class CalendarGrid extends StatelessWidget {
         ),
       );
     }
-
-    // Next month faded
     final int cellsAfterHeader = tiles.length - labels.length;
     final int remainder = cellsAfterHeader % 7;
     if (remainder != 0) {

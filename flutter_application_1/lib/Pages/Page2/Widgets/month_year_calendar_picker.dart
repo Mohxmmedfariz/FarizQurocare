@@ -78,8 +78,6 @@ class _MonthYearCalendarPickerState extends State<MonthYearCalendarPicker> {
           ),
         ),
         const SizedBox(height: 8),
-
-        // Header
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 6),
           child: Row(
@@ -99,8 +97,6 @@ class _MonthYearCalendarPickerState extends State<MonthYearCalendarPicker> {
             ],
           ),
         ),
-
-        // Month & Year wheels
         SizedBox(
           height: pickerHeight,
           child: Row(

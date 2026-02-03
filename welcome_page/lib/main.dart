@@ -67,7 +67,6 @@ class _WelcomeDesign extends StatelessWidget {
       height: designH,
       child: Stack(
         children: [
-          // 1) Full background gradient (EXACT)
           Container(
             width: designW,
             height: designH,
@@ -82,8 +81,6 @@ class _WelcomeDesign extends StatelessWidget {
               ),
             ),
           ),
-
-          // extracted widgets (order preserved)
           const WelcomeBottomPanel(),
           const WelcomeCarHero(),
           const WelcomeHeaderLogo(),
